@@ -61,6 +61,20 @@ Dual background: neurobiology at the bench, computer science in systems and ML. 
 
 ---
 
-## Stack
+## Skills
 
-![Python](https://img.shields.io/badge/Python-2C455D?style=flat-square&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-2C455D?style=flat-square&logo=cplusplus&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-416180?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-416180?style=flat-square&logo=tensorflow&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-5980A6?style=flat-square) ![R](https://img.shields.io/badge/R-5980A6?style=flat-square&logo=r&logoColor=white) ![Go](https://img.shields.io/badge/Go-5980A6?style=flat-square&logo=go&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-5980A6?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-5980A6?style=flat-square&logo=git&logoColor=white)
+#### Languages
+
+![Python](https://img.shields.io/badge/Python-1D2D3D?style=for-the-badge&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-1D2D3D?style=for-the-badge&logo=cplusplus&logoColor=white) ![R](https://img.shields.io/badge/R-1D2D3D?style=for-the-badge&logo=r&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-1D2D3D?style=for-the-badge) ![Go](https://img.shields.io/badge/Go-1D2D3D?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-1D2D3D?style=for-the-badge&logo=openjdk&logoColor=white) ![Verilog](https://img.shields.io/badge/Verilog-1D2D3D?style=for-the-badge) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1D2D3D?style=for-the-badge)
+
+#### Machine Learning & Data
+
+![PyTorch](https://img.shields.io/badge/PyTorch-2C455D?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2C455D?style=for-the-badge&logo=tensorflow&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2C455D?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-2C455D?style=for-the-badge&logo=scipy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-2C455D?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-2C455D?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-2C455D?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-2C455D?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-2C455D?style=for-the-badge&logo=plotly&logoColor=white) ![SpikeInterface](https://img.shields.io/badge/SpikeInterface-2C455D?style=for-the-badge)
+
+#### Tools & DevOps
+
+![Git](https://img.shields.io/badge/Git-416180?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-416180?style=for-the-badge&logo=linux&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-416180?style=for-the-badge&logo=cmake&logoColor=white) ![Make](https://img.shields.io/badge/Make-416180?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-416180?style=for-the-badge&logo=sqlite&logoColor=white) ![Fiji](https://img.shields.io/badge/Fiji-416180?style=for-the-badge) ![LaTeX](https://img.shields.io/badge/LaTeX-416180?style=for-the-badge)
+
+#### Wet Lab
+
+![Primary neuron culture](https://img.shields.io/badge/Primary_neuron_culture-5980A6?style=for-the-badge) ![IHC / ICC](https://img.shields.io/badge/IHC_%2F_ICC-5980A6?style=for-the-badge) ![Cryosectioning](https://img.shields.io/badge/Cryosectioning-5980A6?style=for-the-badge) ![Confocal imaging](https://img.shields.io/badge/Confocal_imaging-5980A6?style=for-the-badge) ![Rodent surgery](https://img.shields.io/badge/Rodent_surgery-5980A6?style=for-the-badge) ![qPCR](https://img.shields.io/badge/qPCR-5980A6?style=for-the-badge)
