@@ -1,0 +1,20 @@
+# --- Claude Design artifacts ---
+# Handoff bundles exported from claude.ai/design
+*.zip
+*.dc.html
+support.js
+
+# Optional: keep design bundles in a dedicated folder (everything inside it)
+design/
+handoffs/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- Editor / tooling ---
+.idea/
+.vscode/
+*.log
