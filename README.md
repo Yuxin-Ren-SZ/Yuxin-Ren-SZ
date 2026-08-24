@@ -60,11 +60,3 @@ Dual background: neurobiology at the bench, computer science in systems and ML. 
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-2C455D?style=flat-square&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-2C455D?style=flat-square&logo=cplusplus&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-416180?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-416180?style=flat-square&logo=tensorflow&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-5980A6?style=flat-square) ![R](https://img.shields.io/badge/R-5980A6?style=flat-square&logo=r&logoColor=white) ![Go](https://img.shields.io/badge/Go-5980A6?style=flat-square&logo=go&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-5980A6?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-5980A6?style=flat-square&logo=git&logoColor=white)
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Yuxin-Ren-SZ&show_icons=true&hide_title=true&hide_rank=true&theme=transparent&title_color=416180&text_color=8a8a90&icon_color=5980A6&hide_border=true) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yuxin-Ren-SZ&layout=compact&theme=transparent&title_color=416180&text_color=8a8a90&hide_border=true&hide=jupyter%20notebook,html)
-
-</div>
