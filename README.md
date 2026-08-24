@@ -9,7 +9,7 @@
 
 MS Artificial Intelligence Engineering – Biomedical Engineering (Research) @ Carnegie Mellon University
 
-✉️ [yuxinren@andrew.cmu.edu](mailto:yuxinren@andrew.cmu.edu) · [ORCID 0009-0007-5162-8016](https://orcid.org/0009-0007-5162-8016) · [GitHub](https://github.com/Yuxin-Ren-SZ)
+✉️ [yuxinren@andrew.cmu.edu](mailto:yuxinren@andrew.cmu.edu)
 
 ---
 
@@ -27,7 +27,11 @@ Dual background: neurobiology at the bench, computer science in systems and ML. 
 |---|---|
 | <sub>C++20 · gRPC · PostgreSQL</sub><br><br>A self-hostable, open-core backend for biospecimen &amp; freezer inventory in academic and clinical labs.<br><br>• Append-only hash-chained audit log<br>• Field-level PHI encryption (envelope KMS)<br>• RBAC via PostgreSQL row-level security<br>• Pluggable storage · aliquot lineage · chain of custody<br>• CI-enforced sanitizer builds | <sub>HTML · JavaScript · zero-dependency</sub><br><br>A browser-only toolbox for the calculations a wet lab does every day.<br><br>• BCA assay, qPCR calculator &amp; plotter<br>• Cell seeding, reverse transcription, plate layout<br>• Reads raw instrument output directly<br>• All data stays local — no login, no backend<br>• [Live tool](https://yuxin-ren-sz.github.io/LabTool/) · [Source](https://github.com/Yuxin-Ren-SZ/LabTool) |
 
-**Research computing** — HD-MEA analysis pipelines (spiking statistics, burst synchrony, network connectivity), a two-state HMM with HDBSCAN clustering for population-state detection, and nnU-Net segmentation that cut MRI volumetrics from 2–3 hours to 10–20 minutes.
+| [Yuxin_MEA](https://github.com/Yuxin-Ren-SZ/Yuxin_MEA) |
+|---|
+| <sub>Python · Kilosort4 · SpikeInterface · Dash</sub><br><br>An end-to-end HD-MEA analysis stack (MaxWell MaxTwo recordings): preprocessing → Kilosort4 spike sorting → metric-threshold auto-curation → network burst detection.<br><br>• ML burst detector: per-unit Poisson HMM + HDBSCAN clustering over a multi-scale feature matrix<br>• Burstlet → network-burst → superburst hierarchy<br>• Interactive Plotly plate viewer + multipage Dash dashboard<br>• ~200-test pytest suite |
+
+**Research computing** — nnU-Net segmentation that cut MRI volumetrics from 2–3 hours to 10–20 minutes.
 
 ---
 
