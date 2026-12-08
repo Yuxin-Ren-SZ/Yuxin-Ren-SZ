@@ -1,49 +1,40 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxin-Ren-SZ/Yuxin-Ren-SZ/main/assets/banner-dark.png">
-  <img alt="Spike raster and LFP from an HD-MEA recording" src="https://raw.githubusercontent.com/Yuxin-Ren-SZ/Yuxin-Ren-SZ/main/assets/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Yuxin Ren: latent-variable models of large-scale neural recordings, for BCI and closed-loop decoding. Rotational latent trajectories above a spike raster with network bursts." src="assets/hero-light.svg" width="100%">
 </picture>
 
-# Yuxin Ren
+I build computational frameworks for **neural population dynamics**: latent-variable models of large-scale recordings (high-density MEA, intracranial EEG) for brain–computer interfaces and closed-loop decoding. Day to day that means linear dynamical systems, dimensionality reduction and signal processing, plus the software that makes them run on real lab data.
 
-**Neural population dynamics · BCI · closed-loop neural decoding**
+I have a dual background, neurobiology at the bench and computer science in systems and ML. I write the pipeline and I run the culture.
 
-MS Artificial Intelligence Engineering – Biomedical Engineering (Research) @ Carnegie Mellon University
+**Now:** MS in AI Engineering – Biomedical Engineering (Research), Carnegie Mellon University  
+**Reach me:** [yuxinren@andrew.cmu.edu](mailto:yuxinren@andrew.cmu.edu)
 
-✉️ [yuxinren@andrew.cmu.edu](mailto:yuxinren@andrew.cmu.edu)
+## Projects
 
----
+<p align="center">
+  <a href="https://github.com/Yuxin-Ren-SZ/FreezerManager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-freezermanager-dark.svg"><img alt="FreezerManager: self-hostable biospecimen and freezer inventory backend in C++20 with a hash-chained audit log, field-level PHI encryption and RLS-backed RBAC." src="assets/card-freezermanager-light.svg" width="406"></picture></a>
+  <a href="https://github.com/Yuxin-Ren-SZ/Yuxin_MEA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yuxin-mea-dark.svg"><img alt="Yuxin_MEA: end-to-end HD-MEA analysis in Python, from Kilosort4 spike sorting to an ML network-burst detector and a Dash dashboard." src="assets/card-yuxin-mea-light.svg" width="406"></picture></a>
+  <a href="https://github.com/Yuxin-Ren-SZ/LabTool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-labtool-dark.svg"><img alt="LabTool: zero-dependency browser tools for wet-lab calculations: BCA assay, qPCR analysis, RT and seeding calculators, plate layout planner." src="assets/card-labtool-light.svg" width="406"></picture></a>
+  <a href="https://github.com/Yuxin-Ren-SZ/jj-tutorial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jj-tutorial-dark.svg"><img alt="jj-tutorial: interactive tutorial for the Jujutsu VCS in English and Simplified Chinese, with a simulated jj running in the browser." src="assets/card-jj-tutorial-light.svg" width="406"></picture></a>
+</p>
 
-## About
+**Live:** [LabTool](https://yuxin-ren-sz.github.io/LabTool/) · [jj-tutorial](https://yuxin-ren-sz.github.io/jj-tutorial/)  
+**Smaller tools:** [nb2cleanpdf](https://github.com/Yuxin-Ren-SZ/nb2cleanpdf) re-runs Jupyter notebooks from scratch and exports clean PDFs · [IgorPro2Axon](https://github.com/Yuxin-Ren-SZ/IgorPro2Axon) converts Igor Pro `.pxp` recordings to Axon `.abf`  
+**Research computing:** an nnU-Net segmentation workflow that cut MRI volumetrics from 2–3 hours to 10–20 minutes
 
-I build computational frameworks for characterizing neural population dynamics — latent variable models of large-scale neural recordings, aimed at brain-computer interfaces and closed-loop neural decoding. In practice that means linear dynamical systems, dimensionality reduction, and signal processing applied to high-density multielectrode array and intracranial EEG data.
+## Research
 
-Dual background: neurobiology at the bench, computer science in systems and ML. I write the pipeline and I run the culture.
-
----
-
-## Featured Projects
-
-| [FreezerManager](https://github.com/Yuxin-Ren-SZ/FreezerManager) | [LabTool](https://github.com/Yuxin-Ren-SZ/LabTool) |
-|---|---|
-| <sub>C++20 · gRPC · PostgreSQL</sub><br><br>A self-hostable, open-core backend for biospecimen &amp; freezer inventory in academic and clinical labs.<br><br>• Append-only hash-chained audit log<br>• Field-level PHI encryption (envelope KMS)<br>• RBAC via PostgreSQL row-level security<br>• Pluggable storage · aliquot lineage · chain of custody<br>• CI-enforced sanitizer builds | <sub>HTML · JavaScript · zero-dependency</sub><br><br>A browser-only toolbox for the calculations a wet lab does every day.<br><br>• BCA assay, qPCR calculator &amp; plotter<br>• Cell seeding, reverse transcription, plate layout<br>• Reads raw instrument output directly<br>• All data stays local — no login, no backend<br>• [Live tool](https://yuxin-ren-sz.github.io/LabTool/) · [Source](https://github.com/Yuxin-Ren-SZ/LabTool) |
-
-| [Yuxin_MEA](https://github.com/Yuxin-Ren-SZ/Yuxin_MEA) |
-|---|
-| <sub>Python · Kilosort4 · SpikeInterface · Dash</sub><br><br>An end-to-end HD-MEA analysis stack (MaxWell MaxTwo recordings): preprocessing → Kilosort4 spike sorting → metric-threshold auto-curation → network burst detection.<br><br>• ML burst detector: per-unit Poisson HMM + HDBSCAN clustering over a multi-scale feature matrix<br>• Burstlet → network-burst → superburst hierarchy<br>• Interactive Plotly plate viewer + multipage Dash dashboard<br>• ~200-test pytest suite |
-
-**Research computing** — nnU-Net segmentation that cut MRI volumetrics from 2–3 hours to 10–20 minutes.
-
----
-
-## Research Experience
-
-| Lab | Role | Dates |
+| When | Where | Role |
 |---|---|---|
-| Sadegh Lab, UC Davis Health | Junior Specialist | Mar 2024 – Jul 2026 |
-| Moxon Lab, UC Davis | Student Assistant IV | Sep 2022 – Jun 2024 |
+| 2026 – | Carnegie Mellon University | MS student, AI Engineering – BME (Research) |
+| 2024 – 2026 | Sadegh Lab, UC Davis Health | Junior Specialist |
+| 2022 – 2024 | Moxon Lab, UC Davis | Student Assistant IV |
 
 <details>
-<summary><b>Selected Publications &amp; Posters</b></summary>
+<summary><b>Selected publications &amp; posters</b></summary>
+
+<br>
 
 **Manuscripts in preparation**
 
@@ -59,22 +50,9 @@ Dual background: neurobiology at the bench, computer science in systems and ML. 
 
 </details>
 
----
+## Toolkit
 
-## Skills
-
-#### Languages
-
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/C-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white) ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-%23E16737.svg?style=for-the-badge) ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-%234A4E69.svg?style=for-the-badge)
-
-#### Machine Learning & Data
-
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%238CAAE6.svg?style=for-the-badge&logo=scipy&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%2311557c.svg?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-%234C72B0.svg?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![SpikeInterface](https://img.shields.io/badge/SpikeInterface-%236A5ACD.svg?style=for-the-badge)
-
-#### Tools & DevOps
-
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23064F8C.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Make](https://img.shields.io/badge/Make-%23A42E2B.svg?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Fiji](https://img.shields.io/badge/Fiji-%2300B4A0.svg?style=for-the-badge) ![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
-#### Wet Lab
-
-![Primary neuron culture](https://img.shields.io/badge/Primary_neuron_culture-%232E8B57.svg?style=for-the-badge) ![IHC / ICC](https://img.shields.io/badge/IHC_%2F_ICC-%236A3FA0.svg?style=for-the-badge) ![Cryosectioning](https://img.shields.io/badge/Cryosectioning-%235B7A99.svg?style=for-the-badge) ![Confocal imaging](https://img.shields.io/badge/Confocal_imaging-%2300A5A5.svg?style=for-the-badge) ![Rodent surgery](https://img.shields.io/badge/Rodent_surgery-%23B5433F.svg?style=for-the-badge) ![qPCR](https://img.shields.io/badge/qPCR-%23D97706.svg?style=for-the-badge)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-code-dark.svg"><img alt="Languages: Python, C, C++, R, MATLAB, Go, Java, SystemVerilog. ML and data: PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, Pandas, Matplotlib, Seaborn, Plotly, SpikeInterface." src="assets/toolkit-code-light.svg" width="406"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-lab-dark.svg"><img alt="Tools and DevOps: Git, Linux, Ubuntu, CMake, Make, SQLite, Fiji, LaTeX. Wet lab: primary neuron culture, IHC/ICC, cryosectioning, confocal imaging, rodent surgery, qPCR." src="assets/toolkit-lab-light.svg" width="406"></picture>
+</p>

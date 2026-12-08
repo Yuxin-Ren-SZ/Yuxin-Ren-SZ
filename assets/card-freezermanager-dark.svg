@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="232" viewBox="-3 -3 406 232" role="img" aria-label="FreezerManager: Self-hostable biospecimen &amp; freezer inventory backend for academic and clinical labs. Append-only, hash-chained audit log. Field-level PHI encryption · RLS-backed RBAC. 1,080+ tests under ASan / UBSan / TSan.">
+<title>FreezerManager: Self-hostable biospecimen &amp; freezer inventory backend for academic and clinical labs. Append-only, hash-chained audit log. Field-level PHI encryption · RLS-backed RBAC. 1,080+ tests under ASan / UBSan / TSan.</title>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.fg{fill:#f0f6fc} .muted{fill:#9198a1} .faint{fill:#656c76} .link{fill:#4493f8}
+
+.name{font-size:18px;font-weight:600}
+.tag{font-size:11px;letter-spacing:1.4px}
+.desc{font-size:14px}
+.pt{font-size:13px}
+.ft{font-size:12px}
+</style>
+<defs><clipPath id="c"><rect x=".5" y=".5" width="399" height="225" rx="12"/></clipPath></defs>
+<rect x=".5" y=".5" width="399" height="225" rx="12" fill="#151b23"/>
+<rect x="0" y="0" width="400" height="3" fill="#a538af" clip-path="url(#c)"/>
+<rect x=".5" y=".5" width="399" height="225" rx="12" fill="none" stroke="#3d444d"/>
+<text class="name link" x="24" y="42">FreezerManager</text>
+<text class="mono tag" x="376" y="41" text-anchor="end" fill="#bb68c2">BACKEND</text>
+<text class="desc muted" x="24" y="70">Self-hostable biospecimen &amp; freezer inventory</text>
+<text class="desc muted" x="24" y="90">backend for academic and clinical labs.</text>
+<rect x="24" y="116" width="6" height="6" rx="1.5" fill="#a538af"/>
+<text class="pt fg" x="40" y="124">Append-only, hash-chained audit log</text>
+<rect x="24" y="137" width="6" height="6" rx="1.5" fill="#a538af"/>
+<text class="pt fg" x="40" y="145">Field-level PHI encryption · RLS-backed RBAC</text>
+<rect x="24" y="158" width="6" height="6" rx="1.5" fill="#a538af"/>
+<text class="pt fg" x="40" y="166">1,080+ tests under ASan / UBSan / TSan</text>
+<line x1="24" x2="376" y1="184" y2="184" stroke="#262c36"/>
+<circle cx="30" cy="202" r="6" fill="#f34b7d"/>
+<text class="ft muted" x="42" y="206">C++<tspan class="faint" xml:space="preserve">  ·  gRPC · PostgreSQL · SQLite</tspan></text>
+</svg>

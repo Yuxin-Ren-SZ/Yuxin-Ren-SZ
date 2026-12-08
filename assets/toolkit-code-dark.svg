@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="310" viewBox="-3 -3 406 310" role="img" aria-label="Languages: Python, C, C++, R, MATLAB, Go, Java, SystemVerilog; Ml &amp; Data: PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, Pandas, Matplotlib, Seaborn, Plotly, SpikeInterface">
+<title>Languages: Python, C, C++, R, MATLAB, Go, Java, SystemVerilog; Ml &amp; Data: PyTorch, TensorFlow, NumPy, SciPy, scikit-learn, Pandas, Matplotlib, Seaborn, Plotly, SpikeInterface</title>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.fg{fill:#f0f6fc} .muted{fill:#9198a1} .faint{fill:#656c76} .link{fill:#4493f8}
+
+.lbl{font-size:11px;letter-spacing:1.4px}
+.chip{font-size:12px}
+</style>
+<rect x=".5" y=".5" width="399" height="303" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text class="mono lbl faint" x="24" y="36">LANGUAGES</text>
+<rect x="24.0" y="48" width="78.9" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="61" r="4" fill="#3776AB"/>
+<text class="mono chip fg" x="48.0" y="65.5">Python</text>
+<rect x="109.9" y="48" width="42.3" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="122.9" cy="61" r="4" fill="#A8B9CC"/>
+<text class="mono chip fg" x="133.9" y="65.5">C</text>
+<rect x="159.2" y="48" width="57.0" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="172.2" cy="61" r="4" fill="#1466a4"/>
+<text class="mono chip fg" x="183.2" y="65.5">C++</text>
+<rect x="223.2" y="48" width="42.3" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="236.2" cy="61" r="4" fill="#276DC3"/>
+<text class="mono chip fg" x="247.2" y="65.5">R</text>
+<rect x="272.5" y="48" width="78.9" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="285.5" cy="61" r="4" fill="#E16737"/>
+<text class="mono chip fg" x="296.5" y="65.5">MATLAB</text>
+<rect x="24.0" y="82" width="49.6" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="95" r="4" fill="#00ADD8"/>
+<text class="mono chip fg" x="48.0" y="99.5">Go</text>
+<rect x="80.6" y="82" width="64.3" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="93.6" cy="95" r="4" fill="#ED8B00"/>
+<text class="mono chip fg" x="104.6" y="99.5">Java</text>
+<rect x="151.9" y="82" width="130.2" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="164.9" cy="95" r="4" fill="#60637b"/>
+<text class="mono chip fg" x="175.9" y="99.5">SystemVerilog</text>
+<text class="mono lbl faint" x="24" y="142">ML &amp; DATA</text>
+<rect x="24.0" y="154" width="86.2" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="167" r="4" fill="#EE4C2C"/>
+<text class="mono chip fg" x="48.0" y="171.5">PyTorch</text>
+<rect x="117.2" y="154" width="108.2" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="130.2" cy="167" r="4" fill="#FF6F00"/>
+<text class="mono chip fg" x="141.2" y="171.5">TensorFlow</text>
+<rect x="232.4" y="154" width="71.6" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="245.4" cy="167" r="4" fill="#4DABCF"/>
+<text class="mono chip fg" x="256.4" y="171.5">NumPy</text>
+<rect x="24.0" y="188" width="71.6" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="201" r="4" fill="#8CAAE6"/>
+<text class="mono chip fg" x="48.0" y="205.5">SciPy</text>
+<rect x="102.6" y="188" width="122.8" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="115.6" cy="201" r="4" fill="#F7931E"/>
+<text class="mono chip fg" x="126.6" y="205.5">scikit-learn</text>
+<rect x="232.4" y="188" width="78.9" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="245.4" cy="201" r="4" fill="#E70488"/>
+<text class="mono chip fg" x="256.4" y="205.5">Pandas</text>
+<rect x="24.0" y="222" width="108.2" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="235" r="4" fill="#2e698c"/>
+<text class="mono chip fg" x="48.0" y="239.5">Matplotlib</text>
+<rect x="139.2" y="222" width="86.2" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="152.2" cy="235" r="4" fill="#4C72B0"/>
+<text class="mono chip fg" x="163.2" y="239.5">Seaborn</text>
+<rect x="232.4" y="222" width="78.9" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="245.4" cy="235" r="4" fill="#566486"/>
+<text class="mono chip fg" x="256.4" y="239.5">Plotly</text>
+<rect x="24.0" y="256" width="137.5" height="26" rx="13" fill="#0d1117" stroke="#3d444d"/>
+<circle cx="37.0" cy="269" r="4" fill="#6A5ACD"/>
+<text class="mono chip fg" x="48.0" y="273.5">SpikeInterface</text>
+</svg>

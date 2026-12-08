@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="310" viewBox="-3 -3 406 310" role="img" aria-label="Tools &amp; Devops: Git, Linux, Ubuntu, CMake, Make, SQLite, Fiji, LaTeX; Wet Lab: Primary neuron culture, IHC / ICC, Cryosectioning, Confocal imaging, Rodent surgery, qPCR">
+<title>Tools &amp; Devops: Git, Linux, Ubuntu, CMake, Make, SQLite, Fiji, LaTeX; Wet Lab: Primary neuron culture, IHC / ICC, Cryosectioning, Confocal imaging, Rodent surgery, qPCR</title>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.fg{fill:#1f2328} .muted{fill:#59636e} .faint{fill:#8c959f} .link{fill:#0969da}
+
+.lbl{font-size:11px;letter-spacing:1.4px}
+.chip{font-size:12px}
+</style>
+<rect x=".5" y=".5" width="399" height="303" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text class="mono lbl faint" x="24" y="36">TOOLS &amp; DEVOPS</text>
+<rect x="24.0" y="48" width="57.0" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="37.0" cy="61" r="4" fill="#F05032"/>
+<text class="mono chip fg" x="48.0" y="65.5">Git</text>
+<rect x="88.0" y="48" width="71.6" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="101.0" cy="61" r="4" fill="#b58f1a"/>
+<text class="mono chip fg" x="112.0" y="65.5">Linux</text>
+<rect x="166.6" y="48" width="78.9" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="179.6" cy="61" r="4" fill="#E95420"/>
+<text class="mono chip fg" x="190.6" y="65.5">Ubuntu</text>
+<rect x="252.5" y="48" width="71.6" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="265.5" cy="61" r="4" fill="#064F8C"/>
+<text class="mono chip fg" x="276.5" y="65.5">CMake</text>
+<rect x="24.0" y="82" width="64.3" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="37.0" cy="95" r="4" fill="#A42E2B"/>
+<text class="mono chip fg" x="48.0" y="99.5">Make</text>
+<rect x="95.3" y="82" width="78.9" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="108.3" cy="95" r="4" fill="#003B57"/>
+<text class="mono chip fg" x="119.3" y="99.5">SQLite</text>
+<rect x="181.2" y="82" width="64.3" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="194.2" cy="95" r="4" fill="#00a693"/>
+<text class="mono chip fg" x="205.2" y="99.5">Fiji</text>
+<rect x="252.5" y="82" width="71.6" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="265.5" cy="95" r="4" fill="#008080"/>
+<text class="mono chip fg" x="276.5" y="99.5">LaTeX</text>
+<text class="mono lbl faint" x="24" y="142">WET LAB</text>
+<rect x="24.0" y="154" width="196.0" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="37.0" cy="167" r="4" fill="#2E8B57"/>
+<text class="mono chip fg" x="48.0" y="171.5">Primary neuron culture</text>
+<rect x="227.0" y="154" width="100.9" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="240.0" cy="167" r="4" fill="#6A3FA0"/>
+<text class="mono chip fg" x="251.0" y="171.5">IHC / ICC</text>
+<rect x="24.0" y="188" width="137.5" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="37.0" cy="201" r="4" fill="#5B7A99"/>
+<text class="mono chip fg" x="48.0" y="205.5">Cryosectioning</text>
+<rect x="168.5" y="188" width="152.1" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="181.5" cy="201" r="4" fill="#00A5A5"/>
+<text class="mono chip fg" x="192.5" y="205.5">Confocal imaging</text>
+<rect x="24.0" y="222" width="137.5" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="37.0" cy="235" r="4" fill="#B5433F"/>
+<text class="mono chip fg" x="48.0" y="239.5">Rodent surgery</text>
+<rect x="168.5" y="222" width="64.3" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="181.5" cy="235" r="4" fill="#D97706"/>
+<text class="mono chip fg" x="192.5" y="239.5">qPCR</text>
+</svg>
